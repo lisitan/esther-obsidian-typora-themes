@@ -1,6 +1,6 @@
 # Changelog
 
-## Unreleased
+## 1.1.20 — 2026-08-03
 
 - Fixed rendered Mermaid diagrams in Typora so the code-block toolbar no longer covers the diagram and wide SVG content remains accessible.
 - Added separate Paper and Midnight Mermaid palettes for readable nodes, labels, lines, and arrows.
