@@ -1182,6 +1182,23 @@ body .markdown-source-view.mod-cm6 .cm-line.HyperMD-quote:not(.HyperMD-callout):
   color: var(--esther-code-muted);
 }
 
+/* Keep wide Mermaid diagrams inside their own scroll area instead of widening the note. */
+:is(.markdown-rendered, .markdown-source-view.mod-cm6) .mermaid {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 100%;
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-inline: contain;
+}
+
+:is(.markdown-rendered, .markdown-source-view.mod-cm6) .mermaid > svg {
+  display: block;
+  max-width: none;
+  height: auto;
+  margin-inline: auto;
+}
+
 /* Callouts */
 .callout {
   border: 0;
