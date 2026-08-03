@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased
+
+- Fixed rendered Mermaid diagrams in Typora so the code-block toolbar no longer covers the diagram and wide SVG content remains accessible.
+- Added separate Paper and Midnight Mermaid palettes for readable nodes, labels, lines, and arrows.
+- Contained wide Obsidian Mermaid diagrams in their own horizontal scroll area instead of widening or shifting the entire note.
+- Added Mermaid fixtures and manual regression checks for both Typora and Obsidian.
+
 ## 1.1.19 — 2026-07-22
 
 - Fixed Typora's active paragraph becoming faint while editing by keeping the `.md-expand` container out of the auxiliary Markdown text color rule.

@@ -437,6 +437,84 @@ kbd {
   pointer-events: none;
 }
 
+/* Rendered diagrams share Typora's fence wrapper but are not code editors. */
+.md-fences-advanced:not(.md-focus) {
+  margin: 1.5em 0;
+  padding: 1.1em;
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  color: var(--text-color);
+  background: var(--surface-strong);
+  box-shadow: 0 10px 26px var(--shadow-color);
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: normal;
+  white-space: normal;
+  overflow: visible;
+}
+
+.md-fences-advanced:not(.md-focus)::before,
+.md-fences-advanced:not(.md-focus)::after {
+  content: none;
+  display: none;
+}
+
+.md-fences-advanced:not(.md-focus) .md-fences-adv-panel {
+  margin: 0;
+  padding: 0;
+  overflow-x: auto;
+  overflow-y: visible;
+}
+
+.md-fences-advanced:not(.md-focus) .md-diagram-panel,
+.md-fences-advanced:not(.md-focus) .md-diagram-panel > svg,
+.md-fences-advanced:not(.md-focus) .mermaid-svg {
+  display: block;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  overflow: visible;
+}
+
+#write .md-diagram[lang="mermaid"] .node rect,
+#write .md-diagram[lang="mermaid"] .node circle,
+#write .md-diagram[lang="mermaid"] .node ellipse,
+#write .md-diagram[lang="mermaid"] .node polygon,
+#write .md-diagram[lang="mermaid"] .node path {
+  fill: var(--surface-soft) !important;
+  stroke: var(--primary-color) !important;
+}
+
+#write .md-diagram[lang="mermaid"] text,
+#write .md-diagram[lang="mermaid"] .label,
+#write .md-diagram[lang="mermaid"] .label text,
+#write .md-diagram[lang="mermaid"] .label span,
+#write .md-diagram[lang="mermaid"] .nodeLabel,
+#write .md-diagram[lang="mermaid"] .nodeLabel p,
+#write .md-diagram[lang="mermaid"] .edgeLabel,
+#write .md-diagram[lang="mermaid"] .edgeLabel p,
+#write .md-diagram[lang="mermaid"] .messageText {
+  color: var(--heading-color) !important;
+  fill: var(--heading-color) !important;
+}
+
+#write .md-diagram[lang="mermaid"] .edgePath .path,
+#write .md-diagram[lang="mermaid"] .flowchart-link {
+  stroke: var(--text-muted) !important;
+}
+
+#write .md-diagram[lang="mermaid"] marker path,
+#write .md-diagram[lang="mermaid"] .arrowheadPath {
+  fill: var(--text-muted) !important;
+  stroke: var(--text-muted) !important;
+}
+
+#write .md-diagram[lang="mermaid"] .edgeLabel rect,
+#write .md-diagram[lang="mermaid"] .labelBkg {
+  fill: var(--surface-strong) !important;
+  opacity: 1 !important;
+}
+
 .md-fences .CodeMirror-code {
   color: var(--code-text);
 }
